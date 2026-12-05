@@ -1,0 +1,7 @@
+2026-12-01T08:00:00Z INFO auth-api Server listening on port 8080
+{"timestamp": "2026-12-01T08:01:00Z", "level": "ERROR", "service": "auth-api", "message": "Database connection timeout", "host": "web-01"}
+
+2026-12-01 08:01:30,500 [ERROR] auth-api: Database connection timeout
+{"ts": "2026-12-01T08:02:00Z", "lvl": "FATAL", "app": "auth-api", "msg": "Connection pool exhausted", "retries": 3}
+this line is malformed and should be recorded as a parse error
+2026-12-01T08:02:15Z WARN billing-worker Retrying payment webhook
